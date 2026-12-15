@@ -1,7 +1,7 @@
 {
-  "name": "Trang viên tri thức",
-  "short_name": "Trang viên",
-  "description": "Cảnh 3D tương tác «Trang viên tri thức» của Đỗ Thùy Hương: tám khu, bốn thời khắc ánh sáng, ba phương tiện đi lại.",
+  "name": "Le Domaine de Hương",
+  "short_name": "Le Domaine",
+  "description": "Le Domaine de Hương (Trang viên tri thức): cảnh 3D tương tác của Đỗ Thùy Hương, gồm tám khu, bốn thời khắc ánh sáng, ba phương tiện đi lại.",
   "lang": "vi",
   "start_url": "./",
   "scope": "./",
