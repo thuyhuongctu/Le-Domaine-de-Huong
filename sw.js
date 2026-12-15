@@ -2,7 +2,7 @@
    Nâng số CACHE mỗi lần đổi nội dung, nếu không khách cũ vẫn thấy bản cũ.
    Tệp .mp3/.mp4 và assets/canh/thap.html cố ý KHÔNG khai ở đây: nặng, mà
    thiếu chúng thì cảnh vẫn chạy. */
-const CACHE = 'trangvien-v10';
+const CACHE = 'trangvien-v11';
 const CORE = [
   "./",
   "assets/css/achievements.css",
@@ -57,11 +57,11 @@ const CORE = [
   "assets/vendor/three-r128.min.js",
   "assets/video/cong-sen-chao-poster.webp",
   "favicon.ico",
-  "icons/apple-touch-icon.png",
-  "icons/icon-192.png",
-  "icons/icon-512.png",
-  "icons/icon-maskable-192.png",
-  "icons/icon-maskable-512.png",
+  "icons/apple-touch-icon-v2.png",
+  "icons/icon-192-v2.png",
+  "icons/icon-512-v2.png",
+  "icons/icon-maskable-192-v2.png",
+  "icons/icon-maskable-512-v2.png",
   "index.html",
   "manifest.webmanifest"
 ];
