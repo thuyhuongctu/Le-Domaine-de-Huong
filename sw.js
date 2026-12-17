@@ -2,7 +2,7 @@
    Nâng số CACHE mỗi lần đổi nội dung, nếu không khách cũ vẫn thấy bản cũ.
    Tệp .mp3/.mp4 và assets/canh/thap.html cố ý KHÔNG khai ở đây: nặng, mà
    thiếu chúng thì cảnh vẫn chạy. */
-const CACHE = 'trangvien-v13';
+const CACHE = 'trangvien-v14';
 const CORE = [
   "./",
   "assets/css/achievements.css",
@@ -22,15 +22,15 @@ const CORE = [
   "assets/fonts/bevietnampro-600-vn.woff2",
   "assets/fonts/bevietnampro-700-vn.woff2",
   "assets/img/cheo-xuong-dong-sen.webp",
-  "assets/img/huong-ai-chan-dung.webp",
-  "assets/img/huong-ai-chao.webp",
-  "assets/img/huong-ai-cuon-thu.webp",
-  "assets/img/huong-ai-dan-nguyet.webp",
-  "assets/img/huong-ai-doc-sach.webp",
-  "assets/img/huong-ai-sen-sang.webp",
-  "assets/img/huong-ai-sen.webp",
-  "assets/img/huong-ai-thuyen.webp",
-  "assets/img/huong-ai-xe-dap.webp",
+  "assets/img/huong-ai-chan-dung-v2.webp",
+  "assets/img/huong-ai-chao-v3.webp",
+  "assets/img/huong-ai-cuon-thu-v3.webp",
+  "assets/img/huong-ai-dan-nguyet-v3.webp",
+  "assets/img/huong-ai-doc-sach-v3.webp",
+  "assets/img/huong-ai-sen-sang-v3.webp",
+  "assets/img/huong-ai-sen-v3.webp",
+  "assets/img/huong-ai-thuyen-v3.webp",
+  "assets/img/huong-ai-xe-dap-v3.webp",
   "assets/img/khu-am-nhac-dan-nguyet.webp",
   "assets/img/khu-gioi-thieu-chong-tra.webp",
   "assets/img/khu-hoc-thuat-an-thu.webp",
