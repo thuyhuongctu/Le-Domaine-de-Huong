@@ -1,0 +1,7 @@
+# robots.txt: Le Domaine de Hương (trang viên)
+# Phục vụ trên GitHub Pages tại https://domaine.jemappellehuong.com/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://domaine.jemappellehuong.com/sitemap.xml
