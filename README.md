@@ -8,6 +8,8 @@
 
 [![Open the scene](https://img.shields.io/badge/open-the_3D_scene-c45c3a?style=for-the-badge)](https://domaine.jemappellehuong.com/)
 &nbsp;
+[![Get it on Google Play](https://img.shields.io/badge/Android-Google_Play-3f6f68?style=for-the-badge)](https://play.google.com/store/apps/details?id=io.github.thuyhuongctu.ledomaine)
+&nbsp;
 [![Licence](https://img.shields.io/badge/licence-all_rights_reserved-3f6f68?style=for-the-badge)](LICENSE)
 
 </div>
