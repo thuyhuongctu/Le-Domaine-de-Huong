@@ -92,3 +92,11 @@ dẫn về trang nhạc trên trang cá nhân thay vì nhúng tệp.
 
 Cùng lý do, thư viện nhạc trong `assets/js/music.js` đã rút từ 34 bài xuống còn
 hai bản nhạc nền của khuôn viên; các bài khác nghe ở trang nhạc.
+
+---
+
+## 7. Bản đồ Việt Nam in chìm (`assets/js/ban-do-chim.js`)
+
+Đường bờ đất liền và đảo ven bờ giản lược từ Natural Earth 1:10m
+(<https://www.naturalearthdata.com/>), phạm vi công cộng. Quần đảo Hoàng Sa và
+quần đảo Trường Sa do tác giả đặt theo kinh vĩ độ.
