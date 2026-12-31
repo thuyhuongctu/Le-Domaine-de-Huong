@@ -48,7 +48,7 @@
     '#ban-do-chim.canh .vm-bo{opacity:.32}#ban-do-chim.canh .vm-dao{opacity:.62}#ban-do-chim.canh .vm-ten{opacity:.55}',
     'body:has(>#cong)>#ban-do-chim.canh{z-index:91}',
     '@media (max-width:1150px){#ban-do-chim{right:50%;transform:translate(50%,-50%);width:min(84vw,400px)}',
-    '#ban-do-chim .vm-dao{opacity:.42}#ban-do-chim.toi .vm-dao{opacity:.55}}',
+    '#ban-do-chim .vm-dao{opacity:.42}#ban-do-chim.toi .vm-dao{opacity:.55}#ban-do-chim.canh .vm-bo{opacity:.2}#ban-do-chim.canh .vm-dao{opacity:.45}}',
     NHAT ? 'body:has(' + NHAT + ')>#ban-do-chim{opacity:.6}' : '',
     AN ? AN + '{display:none!important}' : '',
     '#ban-do-chim.nhuong{opacity:0}',
