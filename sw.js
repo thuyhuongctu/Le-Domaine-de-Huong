@@ -2,7 +2,7 @@
    Nâng số CACHE mỗi lần đổi nội dung, nếu không khách cũ vẫn thấy bản cũ.
    Tệp .mp3/.mp4 và assets/canh/thap.html cố ý KHÔNG khai ở đây: nặng, mà
    thiếu chúng thì cảnh vẫn chạy. */
-const CACHE = 'trangvien-v18';
+const CACHE = 'trangvien-v19';
 const CORE = [
   "./",
   "assets/css/achievements.css",
@@ -50,6 +50,8 @@ const CORE = [
   "assets/js/sound-fx.js",
   "assets/js/story-quest.js",
   "assets/js/tuyet-roi.js",
+  "assets/js/phao-hoa.js",
+  "assets/js/huong-be-mui-don-xuan-2027-v1.webp",
   "assets/models/kenney/LICENSE-kenney-nature-kit.txt",
   "assets/models/kenney/tree_palm.glb",
   "assets/models/kenney/tree_palmBend.glb",
